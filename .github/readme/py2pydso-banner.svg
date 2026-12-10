@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" role="img" aria-label="py2pydso">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#24466E"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="720" height="180" rx="20" fill="#0B1220"/>
+  <rect x="0" y="0" width="720" height="180" rx="20" fill="url(#dots)"/>
+
+  <!-- 打包立方体图标 -->
+  <rect x="20" y="24" width="132" height="132" rx="30" fill="#111F35" stroke="#24466E" stroke-width="2"/>
+  <path d="M86 44 128 68 86 92 44 68Z" fill="#3B82F6"/>
+  <path d="M44 68 86 92 86 134 44 110Z" fill="#1D4ED8"/>
+  <path d="M128 68 86 92 86 134 128 110Z" fill="#2563EB"/>
+  <path d="M86 44v48M44 68l42 24 42-24M44 110l42 24 42-24M86 92v42" fill="none" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M68 69c6-10 14-10 20-2 5 7 13 6 18-3" fill="none" stroke="#FFD43B" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 源码保护标记 -->
+  <circle cx="124" cy="120" r="22" fill="#0B1220" stroke="#5EEAD4" stroke-width="3"/>
+  <path d="M116 116v-6a8 8 0 0 1 16 0v6" fill="none" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round"/>
+  <rect x="112" y="116" width="24" height="18" rx="5" fill="#5EEAD4"/>
+  <circle cx="124" cy="124" r="3" fill="#0B1220"/>
+  <rect x="123" y="126" width="2" height="5" rx="1" fill="#0B1220"/>
+
+  <!-- 字标 -->
+  <text x="176" y="92" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#FFFFFF"><tspan fill="#FFD43B">py2</tspan>pydso</text>
+  <text x="179" y="128" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="16" font-weight="500" letter-spacing="1" fill="#8FA6C4">源码保护 · 原生扩展 · 跨平台分发</text>
+
+  <!-- 产物标识 -->
+  <rect x="566" y="44" width="64" height="36" rx="18" fill="#152744" stroke="#2E5C8A" stroke-width="1.5"/>
+  <text x="598" y="68" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', monospace" font-size="15" font-weight="700" fill="#FFD43B">.pyd</text>
+  <rect x="566" y="100" width="64" height="36" rx="18" fill="#152744" stroke="#2E5C8A" stroke-width="1.5"/>
+  <text x="598" y="124" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', monospace" font-size="15" font-weight="700" fill="#5EEAD4">.so</text>
+</svg>
